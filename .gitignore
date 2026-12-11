@@ -1,26 +1,12 @@
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Build artifacts
-build/
-dist/
-*.spec
-
-# Local runtime config
-config.json
-*.ico
-
-# IDE/editor
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
+# Public release inputs. Local desktop artwork, builds and personal settings
+# stay outside Git; add a new path deliberately when it belongs to the core.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/rest_reminder.py
+!/reminder_core.py
+!/启动提醒.bat
+!/tests/
+/tests/*
+!/tests/test_core.py
