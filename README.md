@@ -1,51 +1,67 @@
-<div align="center">
+<h1>
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/readme/cover-night-small.png">
+    <source media="(max-width: 640px)" srcset="docs/readme/cover-day-small.png">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/cover-night.png">
+    <img src="docs/readme/cover-day.png" width="100%" alt="Rest Reminder · Windows 休息提醒器。每二十分钟，抬头看看远处。">
+  </picture>
+</h1>
 
-# Rest Reminder
+**[↓ 下载 Windows 版 · v2.0.0](https://github.com/FelixWeekly/RestReminder/releases/download/v2.0.0/RestReminder.exe)**　 ·　[版本说明](https://github.com/FelixWeekly/RestReminder/releases/tag/v2.0.0)　 ·　[SHA-256 校验](https://github.com/FelixWeekly/RestReminder/releases/download/v2.0.0/SHA256SUMS.txt)
 
-一个安静的 Windows 休息提醒器。<br>
-专注时，把时钟交给桌面一角的「旁注」。到了休息时间，再抬头看看窗外。
+Rest Reminder 在 Windows 桌面上提醒你抬头望远，也帮你记着起身走动的时间。下载后，把 `RestReminder.exe` 放进可写入的文件夹，双击打开，点 **启动提醒**。程序可离线运行，已自带 Python 环境。
 
-**[下载 Windows 版 · 2.0.0](https://github.com/FelixWeekly/RestReminder/releases/download/v2.0.0/RestReminder.exe)**　·　[版本说明](https://github.com/FelixWeekly/RestReminder/releases/tag/v2.0.0)
+## 两小时里，怎么休息？
 
-</div>
+封面上的表盘走完一圈是两小时。按默认设置，每走一大格，就到了一个休息的节点。
 
----
+| 到了这一刻 | 给自己一点时间 |
+| :--- | :--- |
+| **20 分钟** | 屏幕角落出现小提醒。把视线移向远处，20 秒后提醒自行收起，也可以点「知道了」。 |
+| **2 小时** | 居中的休息窗开始 60 秒倒计时。起身走走，等它结束，或点「跳过」开始下一轮。两种提醒同时到期时，优先进入这次长休息。 |
 
-## 留出一段休息时间
+想先看看弹窗，点 **立即测试**。预览期间，正式提醒照常计时。想调整节奏，先停止提醒，改好两次提醒的间隔和休息时长，再重新启动；大提醒的间隔应长于小提醒。
 
-下载 `RestReminder.exe`，放进一个可以写入的文件夹，双击打开。点 **启动提醒**，两组倒计时会同时开始。Windows 版可离线使用，已包含 Python 运行环境。
+## Jot，旁注
 
-| 时机 | 桌面上会发生什么 |
-| --- | --- |
-| 每 20 分钟 | 屏幕角落弹出小提醒。望向远处 20 秒，也可以点「知道了」提前收起。 |
-| 每 2 小时 | 居中显示 60 秒的休息倒计时。起身走走，结束后自动开始下一轮；点「跳过」也会重新计时。 |
-| 想先试一次 | 点「立即测试」预览小提醒或强制休息。预览期间，正式提醒按原计划计时。 |
+> *jot something down*，随手记下几笔。
 
-想换个节奏，可以先停止提醒，修改小提醒间隔、大提醒间隔和休息时长，再次启动。大提醒间隔应长于小提醒间隔。
+打开 **悬浮窗**，那枚蜂黄色、右上角折起的书签就是 Jot。闲着时它会眨眼，犯困时会打哈欠。把它拖到屏幕另一边，它会随手势轻轻倾斜，放下时再朝你笑一下。
 
-## 桌面一角的旁注
+**单击 Jot** 可以展开两组提醒的剩余时间和副时钟。副时钟支持正计时，也可以从 5、15、25 分钟开始倒数。点「收起」或按 `Esc`，就又是一枚小书签。
 
-打开 **悬浮窗**，一枚蜂黄色的折纸书签会停在桌面上。它有时眨眼，犯困时会打哈欠。拖动时它会顺着手势轻轻倾斜，松手后朝你笑一下。
+**右键 Jot 或详情窗** 可以直接关闭悬浮窗。主窗口最小化时，提醒和副时钟继续运行；关闭主窗口则退出程序。
 
-- **单击旁注**展开详情，查看两组提醒还剩多久。点「收起」或按 `Esc` 回到角色。
-- **副时钟**可以正计时，也可以选 5、15 或 25 分钟倒计时。暂停和清零只作用于副时钟。
-- **右键旁注或详情**，选「关闭悬浮窗」。主窗口最小化后，提醒和副时钟照常运行。
+## 设置和源码
 
-间隔、悬浮窗位置和置顶偏好保存在程序旁的 `config.json`。升级时先退出旧版，把新的 EXE 放回同一文件夹，即可沿用这些设置。关闭主窗口会退出程序。
+<details>
+<summary><strong>升级时，怎样保留我的设置？</strong></summary>
 
-## 运行开源核心
+提醒间隔、休息时长、悬浮窗的位置和置顶偏好保存在程序旁的 `config.json`。退出旧版，把新 EXE 放回原来的文件夹，下次打开就会沿用这些设置。
 
-公开源码提供与桌面版共用的提醒调度、副时钟和配置读写。安装 Python 3.10 或更高版本，在仓库目录运行下面两条命令即可测试核心，然后在终端启动提醒。终端版只用 Python 标准库，按 `Ctrl+C` 退出。
+</details>
+
+<details>
+<summary><strong>从源码运行计时核心</strong></summary>
+
+仓库中的核心与 Windows 成品共用同一套提醒调度、副时钟和配置读写逻辑。安装 Python 3.10 或更高版本，在仓库目录运行下面的命令，即可在终端启动提醒。核心只依赖 Python 标准库，按 `Ctrl+C` 退出。
 
 ```powershell
-python -m unittest discover -s tests -p test_core.py -v
 python rest_reminder.py
 ```
 
-`reminder_core.py` 使用单调时钟安排提醒。大小提醒同时到期时，优先进入休息；休息结束后重新计算两个截止时间。副时钟单独记录经过的时间，可在自己的程序中通过 `SubClock` 复用。
+要验证大小提醒同时到期、长休息后重置，以及副时钟暂停与恢复等行为，可运行核心测试。
 
-## 代码与角色授权
+```powershell
+python -m unittest discover -s tests -p test_core.py -v
+```
 
-本仓库的核心源代码以 **GNU GPL v3.0 only** 发布。分发受该许可证约束的修改版时，应按条款向接收者提供相应源码。[完整许可证](LICENSE)
+[查看计时核心](reminder_core.py) · [阅读测试](tests/test_core.py)
 
-「旁注」的角色形象、表情、动画美术和应用图标由作者保留权利，仅授权随官方 Rest Reminder 成品使用。单独提取、再分发或用于其他作品，请先取得作者授权。
+</details>
+
+---
+
+核心源代码采用 **GNU GPL v3.0 only**。分发受该许可证约束的修改版时，应按条款向接收者提供相应源码。[完整许可证](LICENSE)
+
+**Jot（旁注）** 的角色形象、表情、动画美术和应用图标由作者保留权利，仅授权随官方 Rest Reminder 成品使用。单独提取、再分发或用于其他作品，请先取得作者授权。

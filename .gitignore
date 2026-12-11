@@ -3,6 +3,14 @@
 /*
 !/.gitignore
 !/README.md
+!/docs/
+/docs/*
+!/docs/readme/
+/docs/readme/*
+!/docs/readme/cover-day.png
+!/docs/readme/cover-night.png
+!/docs/readme/cover-day-small.png
+!/docs/readme/cover-night-small.png
 !/LICENSE
 !/rest_reminder.py
 !/reminder_core.py
