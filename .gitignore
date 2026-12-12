@@ -1,5 +1,5 @@
 # Public release inputs. Local desktop artwork, builds and personal settings
-# stay outside Git; add a new path deliberately when it belongs to the core.
+# stay outside Git. Track the core and the artwork-independent icon code.
 /*
 !/.gitignore
 !/README.md
@@ -14,7 +14,9 @@
 !/LICENSE
 !/rest_reminder.py
 !/reminder_core.py
+!/windows_icons.py
 !/启动提醒.bat
 !/tests/
 /tests/*
 !/tests/test_core.py
+!/tests/test_windows_icons.py

@@ -60,6 +60,19 @@ python -m unittest discover -s tests -p test_core.py -v
 
 </details>
 
+<details>
+<summary><strong>开发中 · Windows 桌面和任务栏图标分开加载</strong></summary>
+
+在不同的显示缩放比例下，桌面快捷方式和任务栏可能需要相同尺寸的图标。[图标模块](windows_icons.py) 会生成两套图标。打包时将 `app.ico` 嵌入 EXE，保留桌面图标的细节。程序运行时从 `taskbar.ico` 加载简化图案，按显示缩放比例选择尺寸。
+
+上方的 v2.0.0 下载尚未包含这项改动。[图标测试](tests/test_windows_icons.py) 使用纯色图像，无需 Jot 原画。安装 Pillow 后可运行全部图标测试。
+
+```powershell
+python -m unittest discover -s tests -p test_windows_icons.py -v
+```
+
+</details>
+
 ---
 
 核心源代码采用 **GNU GPL v3.0 only**。分发受该许可证约束的修改版时，应按条款向接收者提供相应源码。[完整许可证](LICENSE)
